@@ -1,5 +1,6 @@
 NAME:=zombie
 CC:=clang++
+SAN := -fsanitize=address -g
 CFLAGS := -Wall -Wextra -Werror -std=c++98
 ODIR=obj/
 SRCS:=main.cpp Zombie.cpp zombieHorde.cpp
@@ -24,5 +25,9 @@ fclean: clean
 re: fclean
 	@make all
 
+leak: $(OBJS)
+	$(CC) $(CFLAGS) $(SAN) -o $(NAME) $^
+	ASAN_OPTIONS=detect_leaks=1 ./$(NAME)
+	
 .PHONY: all clean fclean re
 
