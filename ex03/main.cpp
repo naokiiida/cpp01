@@ -17,6 +17,8 @@ int main()
 		jim.attack();
 		club.setType("some other type of club");
 		jim.attack();
+		jim.dropWeapon();
+		jim.attack();
 	}
 	{
 		HumanB pop("Pop");

@@ -15,3 +15,7 @@ void HumanB::attack() const {
 void HumanB::setWeapon(Weapon& weapon) {
     _weapon = &weapon;
 }
+
+void HumanB::dropWeapon() {
+    _weapon = nullptr;
+}

@@ -8,9 +8,9 @@ class HumanB
     public:
         HumanB(const std::string& name, Weapon* weapon);
         HumanB(const std::string& name);
-        // ~HumanB();
         void attack() const;
         void setWeapon(Weapon& weapon);
+        void dropWeapon();
     private:
         std::string _name;
         Weapon* _weapon;

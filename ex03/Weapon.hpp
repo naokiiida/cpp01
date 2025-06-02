@@ -5,9 +5,7 @@
 class Weapon
 {
   public:
-	Weapon();
 	Weapon(const std::string& type);
-	// ~Weapon();
 	void setType(const std::string& type);
 	std::string getType() const;
 
