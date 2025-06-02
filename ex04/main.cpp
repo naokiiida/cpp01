@@ -22,12 +22,17 @@ int main(int argc, char *argv[])
 		return (1);
 	}
 	std::ifstream file(filename);
-	if (file.bad())
+	if (!file.is_open())
 	{
 		std::cerr << "File not found\n";
 		return (1);
 	}
 	std::ofstream fout(filename + ".replace");
+	if (!fout.is_open())
+	{
+		std::cerr << "Failed to create output file\n";
+		return (1);
+	}
 	std::string line;
 	while (std::getline(file, line))
 	{
