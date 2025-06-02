@@ -1,3 +1,5 @@
+#ifndef ZOMBIE_HPP
+#define ZOMBIE_HPP
 #include <string>
 
 class Zombie {
@@ -14,3 +16,4 @@ class Zombie {
     std::string _name;
     int _id;
 };
+#endif

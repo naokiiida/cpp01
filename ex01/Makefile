@@ -1,5 +1,5 @@
 NAME:=zombie
-CC:=clang++
+CC:=c++
 SAN := -fsanitize=address -g
 CFLAGS := -Wall -Wextra -Werror -std=c++98
 ODIR=obj/
