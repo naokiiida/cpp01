@@ -28,6 +28,8 @@ re: fclean
 leak: $(OBJS)
 	$(CC) $(CFLAGS) $(SAN) -o $(NAME) $^
 	ASAN_OPTIONS=detect_leaks=1 ./$(NAME)
-	
-.PHONY: all clean fclean re
 
+run: $(NAME)
+	./$<
+
+.PHONY: all clean fclean re
