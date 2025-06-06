@@ -6,6 +6,9 @@ void Zombie::announce(void) {
   std::cout << _name << ": " << "BraiiiiiiinnnzzzZ...\n";
 }
 
+Zombie::Zombie(void) : _name("Unknown") {
+}
+
 Zombie::Zombie(std::string name) : _name(name) {
 }
 
