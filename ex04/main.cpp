@@ -21,13 +21,13 @@ int main(int argc, char *argv[])
 		std::cerr << "Error: Strings are identical.\n";
 		return (1);
 	}
-	std::ifstream file(filename);
+	std::ifstream file(filename.c_str());
 	if (!file.is_open())
 	{
 		std::cerr << "File not found\n";
 		return (1);
 	}
-	std::ofstream fout(filename + ".replace");
+	std::ofstream fout((filename + ".replace").c_str());
 	if (!fout.is_open())
 	{
 		std::cerr << "Failed to create output file\n";
