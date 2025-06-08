@@ -39,12 +39,15 @@ void Harl::complainFilter(std::string level)
         case 'D':
                 std::cout << COLOR_DEBUG << "DEBUG: " << COLOR_RESET;
                 debug();
+                // fallthrough
         case 'I':
                 std::cout << COLOR_INFO << "INFO: " << COLOR_RESET;
                 info();
+                // fallthrough
         case 'W':
                 std::cout << COLOR_WARNING << "WARNING: " << COLOR_RESET;
                 warning();
+                // fallthrough
         case 'E':
                 std::cout << COLOR_ERROR << "ERROR: " << COLOR_RESET;
                 error();
