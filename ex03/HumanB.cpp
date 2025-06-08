@@ -3,7 +3,7 @@
 
 HumanB::HumanB(const std::string& name, Weapon* weapon) : _name(name), _weapon(weapon) {}
 
-HumanB::HumanB(const std::string& name) : _name(name), _weapon(nullptr) {}
+HumanB::HumanB(const std::string& name) : _name(name) {}
 
 void HumanB::attack() const {
     if (_weapon)
@@ -17,5 +17,5 @@ void HumanB::setWeapon(Weapon& weapon) {
 }
 
 void HumanB::dropWeapon() {
-    _weapon = nullptr;
+    _weapon = NULL;
 }
