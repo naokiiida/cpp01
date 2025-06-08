@@ -1,20 +1,19 @@
 #include "Zombie.hpp"
 #include <iostream>
 
-int main(void) {
-    try
+int	main(void)
+{
+	try
 	{
-		Zombie* zombieOnTheHeap = newZombie("Donald Trump");
+		Zombie	*zombieOnTheHeap = newZombie("Donald Trump");
 		zombieOnTheHeap->announce();
-		delete zombieOnTheHeap;
-
 		randomChump("Elon Musk");
+		delete zombieOnTheHeap;
 	}
-	catch (const std::exception& e)
+	catch (const std::exception &e)
 	{
 		std::cerr << "Exception: " << e.what() << std::endl;
 		return (1);
 	}
-
 	return (0);
 }
