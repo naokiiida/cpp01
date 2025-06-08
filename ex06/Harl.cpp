@@ -29,11 +29,11 @@ void Harl::complainFilter(std::string level)
         return;
     }
     // ANSI color codes
-    const char* COLOR_DEBUG = "\033[36m";   // Cyan
-    const char* COLOR_INFO = "\033[32m";    // Green
-    const char* COLOR_WARNING = "\033[33m"; // Yellow
-    const char* COLOR_ERROR = "\033[31m";   // Red
-    const char* COLOR_RESET = "\033[0m";
+    const std::string COLOR_DEBUG = "\033[36m";   // Cyan
+    const std::string COLOR_INFO = "\033[32m";    // Green
+    const std::string COLOR_WARNING = "\033[33m"; // Yellow
+    const std::string COLOR_ERROR = "\033[31m";   // Red
+    const std::string COLOR_RESET = "\033[0m";
 
     switch (level[0]) {
         case 'D':
