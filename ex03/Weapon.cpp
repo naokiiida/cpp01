@@ -7,6 +7,6 @@ void Weapon::setType(const std::string& type) {
     _type = type;
 }
 
-std::string Weapon::getType() const {
+std::string const& Weapon::getType() const {
     return _type;
 }

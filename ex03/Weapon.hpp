@@ -8,7 +8,7 @@ class Weapon
 	Weapon(void);
 	Weapon(const std::string& type);
 	void setType(const std::string& type);
-	std::string getType() const;
+	const std::string& getType() const;
 
   private:
 	std::string _type;
